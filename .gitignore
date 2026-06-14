@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.local
+
+# OJS runtime (never commit)
+backend/ojs/cache/
+backend/ojs/files/
+backend/ojs/config.inc.php
+
+# Frontend / plugin build output (run: npm --prefix frontend run build)
+frontend/dist/
+backend/plugins/generic/reactJournalHome/dist/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Archives and legacy installs (do not re-add)
+ojs/
+ojs-3.4.0-10/
+ojs_private_files*/
+*.tar
+*.tar.gz

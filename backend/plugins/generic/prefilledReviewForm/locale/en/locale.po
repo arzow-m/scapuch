@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language-Team: \n"
+"Language: en\n"
+
+msgid "plugins.generic.prefilledReviewForm.displayName"
+msgstr "Prefilled Review Form Plugin"
+
+msgid "plugins.generic.prefilledReviewForm.description"
+msgstr "This plugin allows prefilling a review form with data from a previous form"
+
+msgid "plugins.generic.prefilledReviewForm.selectFormTitle"
+msgstr "Select a Review Form to Prefill" 
+
+msgid "plugins.generic.prefilledReviewForm.chooseFormLabel"
+msgstr "Select a form to load and click Save to import its elements and settings. Avoid modifying the loaded elements and sections."
+
+msgid "plugins.generic.prefilledReviewForm.selectFormNone"
+msgstr "None"
+
+msgid "plugins.generic.prefilledReviewForm.createSectionsTitle"
+msgstr "Sections"
+
+msgid "manager.reviewForms.addSection"
+msgstr "Add Section"
+
+msgid "manager.reviewForms.editSection"
+msgstr "Edit Section"
+
+msgid "manager.reviewForms.deleteSection"
+msgstr "Delete Section"

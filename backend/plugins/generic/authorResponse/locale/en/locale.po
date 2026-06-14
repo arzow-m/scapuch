@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language-Team: \n"
+"Language: en\n"
+
+msgid "plugins.generic.authorResponse.displayName"
+msgstr "Author Response Form Plugin"
+
+msgid "plugins.generic.authorResponse.description"
+msgstr "This is a plugin that adds a worflow for the author to fill in a form responding to reviewers"
+
+msgid "plugins.generic.authorResponse.completedLabel"
+msgstr "Author Response Requested"
+
+msgid "plugins.generic.authorResponse.completedMessage"
+msgstr "The author has been successfully notified to respond to the reviewer's feedback."
+
+msgid "plugins.generic.authorResponse.description"
+msgstr "Allows the author to respond to reviewer feedback."
+
+msgid "plugins.generic.authorResponse.label"
+msgstr "Request Author Response"
+
+msgid "plugins.generic.authorResponse.log"
+msgstr "Author response requested"
+
+msgid "plugins.generic.authorResponse.editorConfirmationTitle"
+msgstr "Confirm Author Response Request"
+
+msgid "plugins.generic.authorResponse.editorConfirmationDescription"
+msgstr "Please confirm your request for the author to provide a response to the reviewers' feedback."
+
+msgid "plugins.generic.authorResponse.editorNote"
+msgstr "Editor Note"
+
+msgid "plugins.generic.authorResponse.editorNoteDescription"
+msgstr "You may provide additional notes or instructions for the author."
+
+msgid "editor.submission.decision.notifyAuthors"
+msgstr "Notify Authors"
+
+msgid "editor.submission.decision.requestAuthorResponse.notifyAuthorsDescription"
+msgstr "Send an email to the author requesting a response to the reviewers' comments."
+
+msgid "editor.submission.roundStatus.pendingAuthorResponse"
+msgstr "The reviewers have provided their initial feedback. Awaiting author response to reviewers' comments"
+
+msgid "grid.reviewerResponses.title"
+msgstr "Review Responses"
+
+msgid "grid.reviewerResponses.name"
+msgstr "Response"
+
+msgid "grid.action.viewResponse"
+msgstr "View Response"
+
+msgid "grid.reviewerResponse"
+msgstr "Reviewer Response"
+
+msgid "grid.action.viewAndCommentOnResponse"
+msgstr "View and Comment on Response"
+
+msgid "author.review.commentForSection"
+msgstr "Authors Response"
+
+msgid "reviewer.submission.save"
+msgstr "Save Response"
+
+msgid "author.response.saved"
+msgstr "Response saved successfully. Please review and respond to any remaining reviewer comments, or confirm your responses if you have completed all sections and upload a revised version of the submission."
+
+msgid "grid.action.updateResponse"
+msgstr "Update Response"
+
+msgid "grid.action.confirmResponses"
+msgstr "Confirm Responses"
+
+msgid "grid.action.confirmResponses.message"
+msgstr "Are you sure you want to confirm your responses? This action cannot be undone."
+
+msgid "editor.submission.roundStatus.reviewsAndAuthorResponseCompleted"
+msgstr "The initial review process and author responses have been completed. Awaiting decision or new review round."
+
+msgid "plugins.generic.authorResponse.log"
+msgstr "Author response requested"
+
+msgid "editor.review.notification.authorResponsesConfirmed"
+msgstr "Responses submitted successfully!"
+
+# Mailable listing (UI)
+msgid "plugins.generic.authorResponse.email.name"
+msgstr "Author Response Submitted (Notify Editors)"
+
+msgid "plugins.generic.authorResponse.email.description"
+msgstr "Notify assigned editors when an author confirms and submits their response to reviewer comments."
+
+msgid "plugins.generic.authorResponse.email.var.reviewRoundNumber"
+msgstr "The review round number"
+
+# Subject/body defaults used by the mailable
+msgid "plugins.generic.authorResponse.email.subject"
+msgstr "Author response submitted (Submission #{$submissionId})"
+
+msgid "plugins.generic.authorResponse.email.body"
+msgstr ""
+"<p>Hello,</p>"
+"<p>The author has completed and submitted their response for “{$submissionTitle}” "
+"(Round {$reviewRoundNumber}).</p>"
+"<p>Review it in the workflow: "
+"<a href=\"{$submissionUrl}\">{$submissionUrl}</a></p>"
+"<p><em>This is an automated message.</em></p>"
+
+# Variable descriptions (appear in Email Templates editor)
+msgid "plugins.generic.authorResponse.email.var.submissionId"
+msgstr "The submission's numeric ID"
+
+msgid "plugins.generic.authorResponse.email.var.submissionTitle"
+msgstr "The submission's title"
+
+msgid "plugins.generic.authorResponse.email.var.reviewRoundNumber"
+msgstr "The review round number"
+
+msgid "plugins.generic.authorResponse.email.var.submissionUrl"
+msgstr "A link to the submission’s workflow page"
+
+msgid "plugins.generic.authorResponse.task.title"
+msgstr "Author response submitted - awaiting next step"
+
+msgid "plugins.generic.authorResponse.grid.title"
+msgstr "Author's Response"
+
+msgid "plugins.generic.authorResponse.column.reviewerName"
+msgstr "Reviewer's Name"

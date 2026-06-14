@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE version SYSTEM "../../../lib/pkp/dtd/pluginVersion.dtd">
+<version>
+	<application>authorResponse</application>
+	<type>plugins.generic</type>
+	<release>1.0.23</release>
+	<date>2026-02-18</date>
+	<class>AuthorResponsePlugin</class>
+</version>

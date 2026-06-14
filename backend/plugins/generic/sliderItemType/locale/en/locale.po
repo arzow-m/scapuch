@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language-Team: \n"
+"Language: en\n"
+
+msgid "plugins.generic.sliderItemType.displayName"
+msgstr "Slider Item Type Plugin"
+
+msgid "plugins.generic.sliderItemType.description"
+msgstr "This plugin adds a slider input field to the review form."
+
+msgid "review.quality"
+msgstr "Quality of Review"
+
+msgid "plugins.generic.sliderItemType.slider"
+msgstr "Slider"
+
+msgid "manager.reviewFormElements.slider"
+msgstr "Slider"
+
+msgid "manager.reviewFormElements.section"
+msgstr "Section"
+
+msgid "manager.reviewFormElements.disableElement"
+msgstr "Disable editing for reviewer in second form"
+
+msgid "manager.reviewFormElements.includeResponseBoxes"
+msgstr "Add Author Response and Reviewer Comment boxes under this item"
+
+msgid "manager.reviewFormElements.primaryTopic"
+msgstr "Primary Topic"
+
+msgid "manager.reviewFormElements.primaryWeight"
+msgstr "Primary Weight"
+
+msgid "manager.reviewFormElements.secondaryTopic"
+msgstr "Secondary Topic"
+
+msgid "manager.reviewFormElements.secondaryWeight"
+msgstr "Secondary Weight"
+
+msgid "manager.reviewFormElements.weightHelp"
+msgstr "Enter a value between 0 and 1. Leave blank if not used."

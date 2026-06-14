@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE version SYSTEM "../../../lib/pkp/dtd/pluginVersion.dtd">
+<version>
+	<application>prefilledReviewForm</application>
+	<type>plugins.generic</type>
+	<release>1.0.9</release>
+	<date>2026-02-18</date>
+	<class>PrefilledReviewFormPlugin</class>
+</version>

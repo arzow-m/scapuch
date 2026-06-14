@@ -1,0 +1,9 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+
+msgid "plugins.generic.reactJournalHome.displayName"
+msgstr "React journal homepage"
+
+msgid "plugins.generic.reactJournalHome.description"
+msgstr "Replaces the journal index with the bundled React SPA and server-rendered bootstrap data."
